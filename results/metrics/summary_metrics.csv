@@ -1,0 +1,3 @@
+case,goal_reached,completion_time_s,path_length_m,lateral_error_rmse_m,maximum_lateral_error_m,speed_error_rmse_mps,maximum_speed_error_mps,mean_absolute_steering_deg,mean_absolute_acceleration_command_mps2
+Open-Loop Feedforward,0,,105.424464,9.136957,11.345540,4.845730,8.588145,1.929497,0.000000
+PID + Stanley Closed Loop,1,13.560000,134.934551,0.399631,1.389829,1.939504,7.000000,3.299504,1.451288
